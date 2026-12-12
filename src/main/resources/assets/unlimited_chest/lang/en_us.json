@@ -1,0 +1,7 @@
+{
+  "gui.unlimited_chest.page": "Page %s/%s",
+  "message.unlimited_chest.upgraded": "Chest expanded to %s slots (level %s/%s)",
+  "message.unlimited_chest.max_level": "This chest is fully expanded already (%s slots)",
+  "message.unlimited_chest.not_enough": "You need %s chests to expand this chest (level %s/%s)",
+  "message.unlimited_chest.info": "Level %s/%s - %s slots - next upgrade: %s chests (sneak + right click while holding chests)"
+}

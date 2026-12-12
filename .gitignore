@@ -1,0 +1,25 @@
+# Gradle
+.gradle/
+build/
+local-repo/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+.vscode/
+
+# OS / misc
+*.log
+*.hprof
+.DS_Store
+Thumbs.db
+
+# 例外：Gradle wrapper 必须提交
+!gradle/wrapper/gradle-wrapper.jar
+
+# 开发运行目录
+run/
+run-*/

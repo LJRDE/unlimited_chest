@@ -1,0 +1,7 @@
+{
+  "gui.unlimited_chest.page": "第 %s/%s 页",
+  "message.unlimited_chest.upgraded": "箱子已扩容至 %s 格（等级 %s/%s）",
+  "message.unlimited_chest.max_level": "这个箱子已经扩容到顶级了（%s 格）",
+  "message.unlimited_chest.not_enough": "需要 %s 个箱子才能扩容（等级 %s/%s）",
+  "message.unlimited_chest.info": "等级 %s/%s · %s 格 · 下一次升级需要 %s 个箱子（潜行并手持箱子右键）"
+}
